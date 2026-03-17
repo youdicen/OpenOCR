@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body {
+    @apply bg-cream text-charcoal overflow-x-hidden;
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: multiply;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-drama {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+}
+
+.font-data {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.magnetic-btn {
+  @apply relative overflow-hidden flex items-center justify-center transition-all duration-300 ease-out hover:scale-103 cursor-pointer;
+}
+
+.magnetic-btn-inner {
+  @apply relative z-10 transition-colors duration-300;
+}
+
+.magnetic-layer {
+  @apply absolute inset-0 translate-y-[100%] group-hover:translate-y-0 transition-transform duration-300 ease-out z-0;
+}
