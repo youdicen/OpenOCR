@@ -29,7 +29,7 @@ export default function Hero() {
       {/* Background Image & Gradient */}
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: 'url("/images/hero-bg.jpg")' }}
+        style={{ backgroundImage: `url("${import.meta.env.BASE_URL}images/hero-bg.jpg")` }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-charcoal/30 via-charcoal/60 to-charcoal"></div>
       </div>

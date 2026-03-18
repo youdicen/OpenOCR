@@ -42,7 +42,7 @@ export default function Philosophy() {
       <div 
         ref={imageRef}
         className="absolute -top-[20%] -bottom-[20%] left-0 right-0 z-0 bg-cover bg-center"
-        style={{ backgroundImage: 'url("/images/philosophy-bg.jpg")' }}
+        style={{ backgroundImage: `url("${import.meta.env.BASE_URL}images/philosophy-bg.jpg")` }}
       >
         <div className="absolute inset-0 bg-charcoal/80"></div>
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-charcoal"></div>

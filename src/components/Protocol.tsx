@@ -157,9 +157,9 @@ export default function Protocol() {
       // 2. Run Tesseract Worker via local files
       setStatusText('INICIALIZANDO RED NEURAL LOCAL (OFFLINE)...');
       const worker = await Tesseract.createWorker('spa', 1, {
-        workerPath: '/tesseract/worker.min.js',
-        corePath: '/tesseract/tesseract-core.wasm.js',
-        langPath: '/tessdata',
+        workerPath: `${import.meta.env.BASE_URL}tesseract/worker.min.js`,
+        corePath: `${import.meta.env.BASE_URL}tesseract/tesseract-core.wasm.js`,
+        langPath: `${import.meta.env.BASE_URL}tessdata`,
         logger: m => {
           if (m.status === 'recognizing text') {
             setProgress(Math.round(m.progress * 100));
